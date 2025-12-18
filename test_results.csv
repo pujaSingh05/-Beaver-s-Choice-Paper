@@ -1,0 +1,21 @@
+request_id,request_date,cash_balance,inventory_value,response
+1,2025-04-01,45097.7,4900.299999999999,Order confirmed for 200 units of Glossy paper. Total cost: $38.00. Estimated delivery date: 2025-04-05.
+2,2025-04-03,45097.7,4900.299999999999,"Sorry, we could not identify the requested product."
+3,2025-04-04,45098.2,4899.799999999999,Order confirmed for 10 units of A4 paper. Total cost: $0.50. Estimated delivery date: 2025-04-04.
+4,2025-04-05,45165.7,4824.8,Order confirmed for 500 units of Cardstock. Total cost: $67.50. Estimated delivery date: 2025-04-09.
+5,2025-04-05,45083.2,4899.799999999999,Order confirmed for 500 units of Cardstock. Total cost: $67.50. Estimated delivery date: 2025-04-09.
+6,2025-04-06,45150.7,4824.8,Order confirmed for 500 units of Cardstock. Total cost: $67.50. Estimated delivery date: 2025-04-10.
+7,2025-04-07,45068.2,4899.799999999999,Order confirmed for 500 units of Cardstock. Total cost: $67.50. Estimated delivery date: 2025-04-11.
+8,2025-04-07,44958.2,4999.8,Order confirmed for 500 units of Glossy paper. Total cost: $90.00. Estimated delivery date: 2025-04-11.
+9,2025-04-07,44996.2,4959.8,Order confirmed for 200 units of Glossy paper. Total cost: $38.00. Estimated delivery date: 2025-04-11.
+13,2025-04-08,45063.7,4884.8,Order confirmed for 500 units of Cardstock. Total cost: $67.50. Estimated delivery date: 2025-04-12.
+12,2025-04-08,45032.2,4914.799999999999,Order confirmed for 200 units of Cardstock. Total cost: $28.50. Estimated delivery date: 2025-04-12.
+10,2025-04-08,45122.2,4814.8,Order confirmed for 500 units of Glossy paper. Total cost: $90.00. Estimated delivery date: 2025-04-12.
+11,2025-04-08,45012.2,4914.799999999999,Order confirmed for 500 units of Glossy paper. Total cost: $90.00. Estimated delivery date: 2025-04-12.
+14,2025-04-09,45012.95,4914.049999999999,Order confirmed for 5 units of Cardstock. Total cost: $0.75. Estimated delivery date: 2025-04-09.
+15,2025-04-12,45013.95,4913.049999999999,Order confirmed for 10 units of Colored paper. Total cost: $1.00. Estimated delivery date: 2025-04-12.
+16,2025-04-13,45013.95,4913.049999999999,"Sorry, we could not identify the requested product."
+17,2025-04-14,44898.95,5013.05,Order confirmed for 1000 units of Paper plates. Total cost: $85.00. Estimated delivery date: 2025-04-18.
+18,2025-04-14,44816.45,5088.05,Order confirmed for 500 units of Cardstock. Total cost: $67.50. Estimated delivery date: 2025-04-18.
+19,2025-04-15,44356.45,5488.05,Order confirmed for 2000 units of Glossy paper. Total cost: $340.00. Estimated delivery date: 2025-04-22.
+20,2025-04-17,44356.45,5488.05,"Sorry, we could not identify the requested product."
